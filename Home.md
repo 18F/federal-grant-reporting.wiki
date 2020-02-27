@@ -1,3 +1,19 @@
-Welcome to the federal-grant-reporting wiki!
+# Phase 1 
+We validated the problem: Grant reporting is a time consuming process that requires duplicative data entry into multiple systems that don’t talk to each other.
+- The team observed the grant management processes and burdens from the perspectives of a grant recipient and a granting agency, we brainstormed and explored possibilities for a more efficient and streamlined reporting process.
 
-Here you'll find prototypes created to improve the grant reporting process. 
+# Phase 2
+The use case for phase 2’s prototyping was that a simple typo in a grantee’s address can prompt a weeks-long clarification process, during which grantees don’t get paid — and can’t do their work. The team made a simple proof of concept, "[Auto-populating the FFR]()," that uses data from the SAM API to prepopulate the SF-425, also known as the FFR (the Federal Financial Report) to reduce duplicative data entry in a process where weeks of delay can be introduced by simple manual data errors.
+
+# Phase 3 
+With more research conducted at the start of phase 3 we developed user stories for a 10x level impact for the people who receive grant funding and the federal employees who manage and audit these grants.
+
+### Prototypes explored in Phase 3. 
+- [Distiller]() 
+- [Audit PDF Extractor]()
+- [Single Audit Finding Resolution]() 
+
+### User Stories
+- 
+
+
