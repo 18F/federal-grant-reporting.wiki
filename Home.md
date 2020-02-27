@@ -11,9 +11,9 @@ The use case for phase 2’s prototyping was that a simple typo in a grantee’s
 With more research conducted at the start of phase 3 we developed user stories for a 10x level impact for the people who receive grant funding and the federal employees who manage and audit these grants.
 
 ### Prototypes explored in Phase 3. 
-- [Distiller]() 
-- [Audit PDF Extractor]()
-- [Single Audit Finding Resolution]() 
+- [Distiller](https://github.com/18F/federal-grant-reporting/wiki/Distiller) 
+- [Audit PDF Extractor](https://github.com/18F/federal-grant-reporting/wiki/Audit-PDF-Extraction)
+- [Single Audit Finding Resolution](https://github.com/18F/federal-grant-reporting/wiki/Single-Audit-Finding-Resolution-(SAFR)) 
 
 ### User Stories
 - 
