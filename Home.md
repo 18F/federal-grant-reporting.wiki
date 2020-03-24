@@ -1,16 +1,18 @@
 This is documentation for [10x](https://10x.gsa.gov/) project that has gone through 3 phases exploring how technology can improve the public’s experience with the government. 
 
-10x envisions a future where federal agencies with shared grantees have visibility into the status of grant findings across the government so that they can track grantee single audit resolution progress across agencies resulting in a reduction in duplication of finding resolution work and better analysis and understanding of grantee risk across agencies. We are working toward this vision by creating a simple way for federal agencies to get and use single audit data so they can assess the status of each grantee faster and resolve grant findings so that they can avoid delays that lead to additional time and money and allow them to focus their time on higher value work like assessing grantee risk.
+10x envisions a future where federal agencies with shared grantees have visibility into the status of grant findings across the government so that they can track grantee single audit resolution progress across agencies resulting in a reduction in duplication of finding resolution work and better analysis and understanding of grantee risk across agencies. 
+
+We are working toward this vision by creating a simple way for federal agencies to get and use single audit data so they can assess the status of each grantee faster and resolve grant findings so that they can avoid delays that lead to additional time and money and allow them to focus their time on higher value work like assessing grantee risk.
 
 
 # Phase 1 
 We validated the problem: Grant reporting is a time consuming process that requires duplicative data entry into multiple systems that don’t talk to each other. The team observed the grant management processes and burdens from the perspectives of a grant recipient and a granting agency, we brainstormed and explored possibilities for a more efficient and streamlined reporting process.
 
 # Phase 2
-The use case for phase 2’s prototyping was that a simple typo in a grantee’s address can prompt a weeks-long clarification process, during which grantees don’t get paid — and can’t do their work. The team made a simple proof of concept, "[Auto-populating the FFR](https://github.com/18F/federal-grant-reporting/wiki/Pre-populating-the-FFR-%5BSF-425%5D)," that uses data from the SAM API to prepopulate the SF-425, also known as the FFR (the Federal Financial Report) to reduce duplicative data entry in a process where weeks of delay can be introduced by simple manual data errors.
+The use case for phase 2’s prototyping was that a simple typo in a grantee’s address can prompt a weeks-long clarification process, during which grantees don’t get paid — and can’t do their work. The team made a simple proof of concept, "[Auto-populating the FFR](https://github.com/18F/federal-grant-reporting/wiki/Pre-populating-the-FFR-%5BSF-425%5D)," that uses data from the SAM API to auto-populate the SF-425, also known as the FFR (the Federal Financial Report) to reduce duplicative data entry in a process where weeks of delay can be introduced by simple manual data errors.
 
 # Phase 3 
-With more research conducted at the start of phase 3 we developed user stories for a 10x level impact for the people who receive grant funding and the federal employees who manage and audit these grants.
+With more research conducted at the start of phase 3 we developed prototypes to address user stories from our research to show proof of concepts for a 10x level impact for the people who receive grant funding and the federal employees who manage and audit these grants.
 
 ## Prototypes explored in Phase 3. 
 - [Distiller](https://github.com/18F/federal-grant-reporting/wiki/Distiller) 
@@ -41,15 +43,15 @@ With more research conducted at the start of phase 3 we developed user stories f
 
 # Key Metrics
 ### Time saved identifying relevant audits 
-- This currently ranges from a few hours to a two days a month for only identifying the single audits relevant to them, depending upon the number of grantees they monitor. Extracting the data from audits and importing them into an agency workflow takes more time.
+- Finding the audits that federal agency teams need to oversee currently ranges from a few hours to two days a month just to identify the single audits relevant to them (depending upon the number of grantees they monitor). Extracting the data from audits and importing them into an agency workflow takes more time.
 ### Time saved processing single audit data 
-- (TBD quantifying this) The 10x team has already built a pdf scraper to automate processes like these so people are not manually combing through the audit PDFs looking for keywords. 
+- (TBD quantifying this) The 10x pdf scraper automates identifying key data in audit PDFs so people are not manually combing through the PDFs looking for keywords. 
 ### Cost savings
-- Up to 40% of a grants budget can be spent on reporting on the grant
-- If we can streamline reporting requirements and reduce duplication of data entry into a new clearinghouse 
+- Currently up to 40% of a grants budget can be spent on reporting on the grant
+- Streamline reporting requirements and reduce duplication of data entry into the clearinghouse 
 ### Improved data quality
 - (TBD quantifying this)
-- Speed to access audits from the clearinghouse
+- Speed to access audits from the clearinghouse increases 
 
 
 
