@@ -1,13 +1,10 @@
 # 10x Federal Grant Reporting project documentation
-10x envisions a future where federal agencies with shared grantees have visibility into the status of grant findings across the government so that they can track grantee single audit resolution progress across agencies resulting in a reduction in duplication of finding resolution work and better analysis and understanding of grantee risk across agencies. 
+_10x envisions a future where federal agencies have visibility into the status of grant findings so that they can track the resolution progress across agencies resulting in a reduction in duplication of finding resolution work and better analysis and understanding of grantee risk._
+- This is documentation for [10x](https://10x.gsa.gov/) project that has gone through 3 phases exploring how technology can improve the public’s experience with the government. We are working toward this vision by creating a simple way for federal agencies to get and use single audit data so they can assess the status of each grantee faster and resolve grant findings so that they can avoid delays that lead to additional time and money and allow them to focus their time on higher value work like assessing grantee risk.
 
-This is documentation for [10x](https://10x.gsa.gov/) project that has gone through 3 phases exploring how technology can improve the public’s experience with the government. We are working toward this vision by creating a simple way for federal agencies to get and use single audit data so they can assess the status of each grantee faster and resolve grant findings so that they can avoid delays that lead to additional time and money and allow them to focus their time on higher value work like assessing grantee risk.
-
-### User-centered design and development
-Our team follows [user-centered design and agile development best practices](https://18f.gsa.gov/partnership-principles/#methodologies). Our work is built incrementally in a build - test - learn process where feedback from  the actual people who will use our products to inform how we define success for our products and the next feature to build, which delivers real value to real people in real-time.
-
-### Working in the open
-We work in the open, with open-source tools. We believe this approach is a good fit for government so that all agencies can use or re-use our work to fit their agency needs. All of our site changes and issues are captured our GitHub repository, and anyone can clone and reuse our codebase.
+### User-centered design and agile development
+- Our team follows [user-centered design and agile development best practices](https://18f.gsa.gov/partnership-principles/#methodologies). Our work is built incrementally in a build - test - learn process where feedback from  the actual people who will use our products to inform how we define success for our products and the next feature to build, which delivers real value to real people in real-time.
+- We work in the open, with open-source tools. We believe this approach is a good fit for government so that all agencies can use or re-use our work to fit their agency needs. Our work is on behalf of the public and is in the public domain.
 
 # Phase 1 
 We validated the problem: Grant reporting is a time consuming process that requires duplicative data entry into multiple systems that don’t talk to each other. The team observed the grant management processes and burdens from the perspectives of a grant recipient and a granting agency, we brainstormed and explored possibilities for a more efficient and streamlined reporting process.
