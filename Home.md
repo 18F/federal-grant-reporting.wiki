@@ -1,8 +1,6 @@
-This is documentation for [10x](https://10x.gsa.gov/) project that has gone through 3 phases exploring how technology can improve the public’s experience with the government. 
-
 10x envisions a future where federal agencies with shared grantees have visibility into the status of grant findings across the government so that they can track grantee single audit resolution progress across agencies resulting in a reduction in duplication of finding resolution work and better analysis and understanding of grantee risk across agencies. 
 
-We are working toward this vision by creating a simple way for federal agencies to get and use single audit data so they can assess the status of each grantee faster and resolve grant findings so that they can avoid delays that lead to additional time and money and allow them to focus their time on higher value work like assessing grantee risk.
+This is documentation for [10x](https://10x.gsa.gov/) project that has gone through 3 phases exploring how technology can improve the public’s experience with the government. We are working toward this vision by creating a simple way for federal agencies to get and use single audit data so they can assess the status of each grantee faster and resolve grant findings so that they can avoid delays that lead to additional time and money and allow them to focus their time on higher value work like assessing grantee risk.
 
 
 # Phase 1 
