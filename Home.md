@@ -40,7 +40,7 @@ With more research conducted at the start of phase 3 we developed prototypes to 
 - As a grantee I want to reduce duplicative data entry in audit reporting so I avoid duplication of work and focus on delivering on grant outcomes.
 ## Auditor User stories
 ### Reporting on the FAC data
-- As a grantee I want to reduce duplicative data entry in audit reporting so I avoid duplication of work and focus on delivering on grant outcomes.
+- As an auditor I want to reduce duplicative data entry in audit reporting so I avoid duplication of work and focus on delivering on grant outcomes.
 
 # Key Metrics
 ### Time saved identifying relevant audits 
