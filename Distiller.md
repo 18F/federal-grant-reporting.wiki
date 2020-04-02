@@ -12,4 +12,4 @@ This codebase spun out of the [10x Federal Grant Reporting Project](https://gith
 - copy findings text and corrective action plans directly from the Distiller
 - download a csv of your search results so you can process the data further or upload to an agency's case management system
 
-[view the prototype](https://demo-fac-distiller.app.cloud.gov/)
+View the [prototype](https://demo-fac-distiller.app.cloud.gov/).
